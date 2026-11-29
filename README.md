@@ -4,8 +4,8 @@ I am a Distinguished Engineer in IBM Cloud Complex Workload Onboarding & Client 
 
 I co-authored “[The Cloud Adoption Playbook](https://www.amazon.de/Cloud-Adoption-Playbook-Transforming-Organization/dp/1119491819)” (Wiley, 2018), documenting proven strategies for transforming an organization with the Cloud. Finally, I am  the Meetup Organizer for [SRE Meetup Munich](https://www.meetup.com/sremuc/).
 
-- 🔭 I’m currently working in and on the Cloud
-- 🌱 I’m currently learning something new, every day
+- 🔭 I’m currently working in and on the Cloud, on topics such as Transformation, SRE, and Platform Engineering
+- 🌱 I’m learning something new, every day
 - 💬 Ask me about Enterprise Adoption of SRE
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: Karate, Dogs, Mountains
